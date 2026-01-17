@@ -1,16 +1,26 @@
-## Hi there 👋
+💫 About Me:
+I am Kipkoech Ezra, a software developer with interests in full-stack development and cybersecurity. I enjoy building practical projects, solving technical challenges, and continuously learning new technologies to create efficient and impactful solutions.
 
-<!--
-**Minamino18/Minamino18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Socials:
+Instagram
 
-Here are some ideas to get you started:
+💻 Tech Stack:
+C++ C C# JavaScript Java HTML5 Python PHP Cloudflare Azure Firebase Netlify Oracle .Net Django NodeJS Next JS React Apache Nginx Jenkins MongoDB MySQL MariaDB MicrosoftSQLServer Prisma SQLite Sketch Adobe Canva Adobe Photoshop Adobe Illustrator Krita GitHub GitLab Git Jest Playwright
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 GitHub Stats:
+
+
+
+
+
+
+🏆 GitHub Trophies
+
+
+🔝 Top Contributed Repo
+
+
+
+
+💰 You can help me by Donating
+[PayPal](https://paypal.me/Ezra Langat)
